@@ -45,6 +45,7 @@
   + https://aigc3d.github.io/VideoMV （2024）
   + https://aigc3d.github.io/GPLD3D/ （CVPR 2024 Oral）
 + 3D Scene:
+  + https://aigc3d.github.io/PointSplatV2  (ICLR 2027) 
   + https://aigc3d.github.io/freditor （ECCV 2024）
   + https://fangchuan.github.io/PanoContext-Former/ （CVPR 2024）
 
